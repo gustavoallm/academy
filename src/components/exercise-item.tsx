@@ -1,6 +1,6 @@
 import { Checkbox } from "@/components/ui/checkbox"
 import { Label } from "@/components/ui/label"
-import { Exercise } from "@/types/workout"
+import type { Exercise } from "@/types/workout"
 import { cn } from "@/lib/utils"
 
 type ExerciseItemProps = {

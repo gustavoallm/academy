@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { WorkoutDayCard } from "./workout-day-card"
-import { WORKOUT_PLAN, WorkoutDay } from "@/types/workout"
+import { WORKOUT_PLAN, type WorkoutDay } from "@/types/workout"
 
 export function WorkoutTracker() {
   const [workoutDays, setWorkoutDays] = useState<WorkoutDay[]>(WORKOUT_PLAN)

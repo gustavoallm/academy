@@ -1,7 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Progress } from "@/components/ui/progress"
-import { WorkoutDay } from "@/types/workout"
+import type { WorkoutDay } from "@/types/workout"
 import { ExerciseItem } from "./exercise-item"
 import { CheckCircle2 } from "lucide-react"
 

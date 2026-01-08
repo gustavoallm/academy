@@ -1,10 +1,10 @@
-import { Dumbbell } from "lucide-react"
-import { ThemeToggle } from "./theme-toggle"
-import { WorkoutTimer } from "./workout-timer"
+import { Dumbbell } from "lucide-react";
+import { ThemeToggle } from "./theme-toggle";
+import { WorkoutTimer } from "./workout-timer";
 
 export function WorkoutHeader() {
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur">
       <div className="container flex h-auto flex-col items-center gap-3 py-4 px-4">
         <div className="flex w-full items-center justify-between">
           <div className="flex items-center gap-2">
@@ -16,5 +16,5 @@ export function WorkoutHeader() {
         <WorkoutTimer />
       </div>
     </header>
-  )
+  );
 }
